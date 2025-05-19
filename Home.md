@@ -279,27 +279,6 @@ npm run dev
 </html>📘 PetPal-AI-Pet-Buddy Wiki
 Welcome to the PetPal AI Pet Buddy wiki — your go-to guide for understanding, using, and contributing to PetPal. 🐾💬
 
-📂 Wiki Index
-[Overview](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#overview)
-
-[How It Works](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#how-it-works)
-
-[🧑‍💻 User Guide](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#user-guide)
-
-[🎨 Sticker Interaction Guide](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#sticker-interaction-guide)
-
-[🧬 Traits and Personalities](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#traits-and-personalities)
-
-[🛠️ Tech Stack](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#tech-stack)
-
-[🚀 Installation & Setup](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#installation--setup)
-
-[🤝 Contributing](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#contributing)
-
-[📅 Changelog](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#changelog)
-
-[📄 License](https://github.com/Praveen-Raj-Ragunathan/PetPal-AI-Pet-Buddy/wiki/_new#license)
-
 📖 Overview
 PetPal is an AI-powered chatbot that acts like a virtual pet. Choose a companion (dog, cat, bird, rabbit, fish), and enjoy emotionally intelligent conversations enhanced with personality and stickers.
 
