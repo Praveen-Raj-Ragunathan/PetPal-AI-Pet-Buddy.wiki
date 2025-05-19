@@ -2,40 +2,6 @@
 <body>
 <!--StartFragment--><h2 data-start="142" data-end="172" class="">📘 PetPal-AI-Pet-Buddy Wiki</h2>
 <p data-start="174" data-end="295" class="">Welcome to the <strong data-start="189" data-end="212">PetPal AI Pet Buddy</strong> wiki — your go-to guide for understanding, using, and contributing to PetPal. 🐾💬</p>
-<hr data-start="297" data-end="300" class="">
-<h3 data-start="302" data-end="319" class="">📂 Wiki Index</h3>
-<ol data-start="321" data-end="712">
-<li data-start="321" data-end="345" class="">
-<p data-start="324" data-end="345" class=""><a data-start="324" data-end="345" class="" rel="noopener" href="#overview">Overview</a></p>
-</li>
-<li data-start="346" data-end="378" class="">
-<p data-start="349" data-end="378" class=""><a data-start="349" data-end="378" class="" rel="noopener" href="#how-it-works">How It Works</a></p>
-</li>
-<li data-start="379" data-end="413" class="">
-<p data-start="382" data-end="413" class=""><a data-start="382" data-end="413" class="" rel="noopener" href="#user-guide">🧑‍💻 User Guide</a></p>
-</li>
-<li data-start="414" data-end="475" class="">
-<p data-start="417" data-end="475" class=""><a data-start="417" data-end="475" class="" rel="noopener" href="#sticker-interaction-guide">🎨 Sticker Interaction Guide</a></p>
-</li>
-<li data-start="476" data-end="535" class="">
-<p data-start="479" data-end="535" class=""><a data-start="479" data-end="535" class="" rel="noopener" href="#traits-and-personalities">🧬 Traits and Personalities</a></p>
-</li>
-<li data-start="536" data-end="568" class="">
-<p data-start="539" data-end="568" class=""><a data-start="539" data-end="568" class="" rel="noopener" href="#tech-stack">🛠️ Tech Stack</a></p>
-</li>
-<li data-start="569" data-end="619" class="">
-<p data-start="572" data-end="619" class=""><a data-start="572" data-end="619" class="" rel="noopener" href="#installation--setup">🚀 Installation &amp; Setup</a></p>
-</li>
-<li data-start="620" data-end="655" class="">
-<p data-start="623" data-end="655" class=""><a data-start="623" data-end="655" class="" rel="noopener" href="#contributing">🤝 Contributing</a></p>
-</li>
-<li data-start="656" data-end="685" class="">
-<p data-start="659" data-end="685" class=""><a data-start="659" data-end="685" class="" rel="noopener" href="#changelog">📅 Changelog</a></p>
-</li>
-<li data-start="686" data-end="712" class="">
-<p data-start="690" data-end="712" class=""><a data-start="690" data-end="712" class="" rel="noopener" href="#license">📄 License</a></p>
-</li>
-</ol>
 <hr data-start="714" data-end="717" class="">
 <h2 data-start="719" data-end="733" class="">📖 Overview</h2>
 <p data-start="735" data-end="939" class=""><strong data-start="735" data-end="745">PetPal</strong> is an AI-powered chatbot that acts like a virtual pet. Choose a companion (dog, cat, bird, rabbit, fish), and enjoy emotionally intelligent conversations enhanced with personality and stickers.</p>
@@ -100,7 +66,7 @@
 <p data-start="1718" data-end="1787" class="">Based on what you say, your pet may respond with expressive stickers.</p>
 </li>
 <li data-start="1788" data-end="1880" class="">
-<p data-start="1790" data-end="1880" class="">Traits influence these too! (See: <a data-start="1824" data-end="1879" class="" rel="noopener" href="#sticker-interaction-guide">Sticker Interaction Guide</a>)</p>
+<p data-start="1790" data-end="1880" class="">Traits influence these too!</p>
 </li>
 </ul>
 <h3 data-start="1882" data-end="1913" class="">🔹 Tips for Best Experience</h3>
